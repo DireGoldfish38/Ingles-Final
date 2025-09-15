@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Abrir index.html en Opera GX",
+            "file": "${workspaceFolder}/index.html",
+            "runtimeExecutable": "C:\\Users\\basto\\AppData\\Local\\Programs\\Opera GX\\opera.exe"
+        }
+    ]
+}

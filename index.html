@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarjetas Genshin y Minecraft</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    #info-btn-container {
+      position: fixed;
+      left: 0;
+  bottom: 100px;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      z-index: 100;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cards-container">
+    <!-- Tarjeta Genshin Impact -->
+  <a href="https://genshin.hoyoverse.com/es/" style="text-decoration:none;">
+      <div class="card">
+        <div class="wrapper">
+          <img src="genshin-cover.jpg" class="cover-image" alt="Fondo Mondstadt" />
+          <div class="card-content">
+            <img src="genshin-character.png" class="character" alt="Personaje Genshin Impact" />
+          </div>
+        </div>
+        <img src="genshin-logo.png" class="logo-bottom" alt="Logo Genshin Impact" />
+      </div>
+    </a>
+      </div>
+    </div>
+
+    <!-- Tarjeta Left -->
+  <a href="https://left4dead.fandom.com/es/wiki/Campañas" style="text-decoration:none;">
+      <div class="card">
+        <div class="wrapper">
+          <img src="left-cover.jpg" class="cover-image" alt="Fondo Minecraft" />
+          <div class="card-content">
+            <img src="left-character.png" class="character" alt="Personaje Minecraft" />
+          </div>
+        </div>
+        <img src="left-logo.png" class="logo-bottom" alt="Logo Minecraft" />
+      </div>
+    </a>
+  </div>
+
+  <div id="info-btn-container">
+    <button id="info-btn" style="padding: 12px 32px; font-size: 1.2rem; border-radius: 8px; border: none; background: #2d2f4a; color: #fff; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.15);">Info</button>
+    <script>
+      document.getElementById('info-btn').onclick = function() {
+        window.location.href = 'info.html';
+      };
+    </script>
+  </div>
+</body>
+</html>
