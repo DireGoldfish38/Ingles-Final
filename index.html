@@ -1,61 +1,115 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tarjetas Genshin y Minecraft</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Genshin Impact - Concept Map</title>
+  <link rel="icon" href="imagen/genshin-logo.png">
   <style>
-    #info-btn-container {
-      position: fixed;
-      left: 0;
-  bottom: 100px;
-      width: 100%;
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('imagen/genshin-cover.jpg') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 30px 20px;
+    }
+
+    header img {
+      width: 250px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-top: 10px;
+    }
+
+    main {
       display: flex;
+      flex-wrap: wrap;
       justify-content: center;
-      z-index: 100;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background: rgba(0, 0, 0, 0.7);
+      border-radius: 10px;
+      width: 300px;
+      padding: 15px;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #ffcc66;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .card h2 {
+      color: #ffcc66;
+      margin-top: 10px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    footer {
+      background: rgba(0, 0, 0, 0.7);
+      padding: 10px;
+      font-size: 0.9rem;
+    }
+
+    footer img {
+      width: 120px;
+      margin-top: 10px;
     }
   </style>
 </head>
 <body>
+  <header>
+    <img src="imagen/genshin-logo.png" alt="Genshin Impact Logo">
+    <h1>Concept Map</h1>
+    <p>Explore the beautiful world of Teyvat</p>
+  </header>
 
-  <div class="cards-container">
-    <!-- Tarjeta Genshin Impact -->
-  <a href="https://genshin.hoyoverse.com/es/" style="text-decoration:none;">
-      <div class="card">
-        <div class="wrapper">
-          <img src="genshin-cover.jpg" class="cover-image" alt="Fondo Mondstadt" />
-          <div class="card-content">
-            <img src="genshin-character.png" class="character" alt="Personaje Genshin Impact" />
-          </div>
-        </div>
-        <img src="genshin-logo.png" class="logo-bottom" alt="Logo Genshin Impact" />
-      </div>
-    </a>
-      </div>
+  <main>
+  <a href="elemt.html" style="text-decoration: none; color: inherit;">
+    <div class="card">
+      <img src="imagen/genshin-elemt.png" alt="Character">
+      <h2>Characters</h2>
+      <p>Each character has unique elemental powers, weapons, and personalities that define their fighting style and story role.</p>
     </div>
+  </a>
 
-    <!-- Tarjeta Left -->
-  <a href="https://left4dead.fandom.com/es/wiki/Campañas" style="text-decoration:none;">
-      <div class="card">
-        <div class="wrapper">
-          <img src="left-cover.jpg" class="cover-image" alt="Fondo Minecraft" />
-          <div class="card-content">
-            <img src="left-character.png" class="character" alt="Personaje Minecraft" />
-          </div>
-        </div>
-        <img src="left-logo.png" class="logo-bottom" alt="Logo Minecraft" />
-      </div>
-    </a>
+  <div class="card" onclick="location.href='world.html'" style="cursor: pointer;">
+    <img src="imagen/genshin-world.png" alt="World">
+    <h2>World</h2>
+    <p>Teyvat is a vast open world full of breathtaking landscapes, cultures, and elemental mysteries waiting to be discovered.</p>
   </div>
 
-  <div id="info-btn-container">
-    <button id="info-btn" style="padding: 12px 32px; font-size: 1.2rem; border-radius: 8px; border: none; background: #2d2f4a; color: #fff; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.15);">Info</button>
-    <script>
-      document.getElementById('info-btn').onclick = function() {
-        window.location.href = 'info.html';
-      };
-    </script>
-  </div>
+    <div class="card" onclick="location.href='personajes.html'" style="cursor: pointer;">
+      <img src="imagen/genshin-character.png" alt="Characters">
+      <h2>Characters</h2>
+      <p>Each character in Genshin Impact represents one of the seven elements: Anemo, Geo, Electro, Dendro, Hydro, Pyro, and Cryo. Their unique abilities and personalities bring the world of Teyvat to life, creating endless possibilities for elemental combinations and adventures.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>Created by <a href="estudiante.html" class="creator-btn">DireGoldfish38</a></p>
+    <img src="imagen/senati-logo.png" alt="SENATI Logo">
+    <p>© 2025 SENATI Project</p>
+  </footer>
 </body>
 </html>

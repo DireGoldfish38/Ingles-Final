@@ -1,72 +1,129 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Información del Estudiante</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Student Information</title>
+  <link rel="icon" href="imagen/genshin-logo.png">
   <style>
     body {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      min-height: 100vh;
-      background: #23243a;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('imagen/genshin-cover.jpg') center/cover no-repeat;
       color: #fff;
-    }
-    .student-box {
-      background: #2d2f4a;
-      border-radius: 16px;
-      padding: 32px;
-      max-width: 500px;
-      box-shadow: 0 4px 24px rgba(0,0,0,0.2);
       text-align: center;
     }
-    h1 {
-      margin-bottom: 16px;
+
+    header {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 30px 20px;
     }
+
+    header img {
+      width: 250px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-top: 10px;
+    }
+
+    .student-box {
+      background: rgba(0, 0, 0, 0.7);
+      border-radius: 16px;
+      padding: 32px;
+      max-width: 450px;
+      margin: 40px auto;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .student-box:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px #ffcc66;
+    }
+
+    .student-photo {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      margin-bottom: 16px;
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+      border: 4px solid #ffcc66;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(.25,.8,.25,1), box-shadow 0.6s, border-color 0.6s, filter 0.6s;
+    }
+
+    .student-photo:hover {
+      transform: scale(1.15) rotateY(360deg);
+      box-shadow: 0 0 25px #ffcc66;
+      filter: brightness(1.2);
+    }
+
     p {
       font-size: 1.1rem;
       line-height: 1.6;
+      text-align: left;
+      margin: 10px 20px;
     }
-    .student-photo {
-      width: 140px;
-      height: 140px;
-      border-radius: 50%;
-      margin-bottom: 16px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
-      border: 4px solid #fff;
-      object-fit: cover;
-      transition: transform 0.6s cubic-bezier(.25,.8,.25,1), box-shadow 0.6s, border-color 0.6s, filter 0.6s;
-      filter: grayscale(0%) brightness(1);
+
+    strong {
+      color: #ffcc66;
     }
-    .student-photo:hover {
-      transform: scale(1.18) rotateY(360deg) rotateZ(-12deg);
-      box-shadow: 0 12px 40px 0 rgba(0, 170, 255, 0.45), 0 0 32px 0 #00aaff;
-      border-color: #00aaff;
-      filter: grayscale(0%) brightness(1.2) drop-shadow(0 0 16px #00aaff);
-      animation: pulse 0.8s infinite alternate;
+
+    .back-btn {
+      display: inline-block;
+      background: #ffcc66;
+      color: #000;
+      font-weight: bold;
+      padding: 10px 20px;
+      margin-top: 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.3s, transform 0.3s;
     }
-    @keyframes pulse {
-      0% { filter: brightness(1.2) drop-shadow(0 0 16px #00aaff); }
-      100% { filter: brightness(1.4) drop-shadow(0 0 32px #00aaff); }
+
+    .back-btn:hover {
+      background: #ffe699;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background: rgba(0, 0, 0, 0.7);
+      padding: 10px;
+      font-size: 0.9rem;
+    }
+
+    footer img {
+      width: 120px;
+      margin-top: 10px;
     }
   </style>
 </head>
 <body>
+  <header>
+    <img src="imagen/genshin-logo.png" alt="Genshin Impact Logo">
+    <h1>Student Information</h1>
+    <p>Personal details of the project creator</p>
+  </header>
+
   <div class="student-box">
-    <img src="foto-estudiante.png" alt="Foto del estudiante" class="student-photo">
-    <h1>Información del Estudiante</h1>
-    <p style="margin-top:32px;">
-      <strong>Name:</strong> Cristian Andres<br>
-      <strong>Major:</strong> Software Engineering<br>
-      <strong>Student ID:</strong> 001507461<br>
-      <strong>Email:</strong> bastoslozanoc@gmail.com<br>
-      <strong>Semester:</strong> 5th<br>
-      <strong>Hobbies:</strong> Programming, Playing video games, Reading<br>
-      <strong>Description:</strong> Software Engineering student interested in web and mobile development.<br>
-    </p>
+    <img src="imagen/foto-estudiante.png" alt="Student Photo" class="student-photo">
+    <p><strong>Name:</strong> Cristian Andres</p>
+    <p><strong>Major:</strong> Software Engineering</p>
+    <p><strong>Student ID:</strong> 001507461</p>
+    <p><strong>Email:</strong> bastoslozanoc@gmail.com</p>
+    <p><strong>Phone:</strong> +51 901 734 954</p>
+    <p><strong>Semester:</strong> 5th</p>
+    <p><strong>Hobbies:</strong> Programming, playing video games, reading, drawing, listening to music and sleeping.</p>
+    <p><strong>Description:</strong> Software Engineering student passionate about web and mobile development.</p>
+
+    <a href="index.html" class="back-btn">← Back to Home</a>
   </div>
+
+  <footer>
+    <p>Created by DireGoldfish38 | SENATI Project 2025</p>
+    <img src="imagen/senati-logo.png" alt="SENATI Logo">
+  </footer>
 </body>
 </html>
